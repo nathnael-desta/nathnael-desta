@@ -10,7 +10,7 @@ I build applied machine learning and end-to-end engineering systems across **com
 
 | Project | Domain | Stack | Key Highlight | Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Empower Vision** | Edge Computer Vision & Assistive AI | YOLOv11n / YOLOv5su, ESP32-CAM, FastAPI, WebSockets, Twilio | Wearable obstacle detection, 5-region distance estimation, TTS prompts & fall/SOS alerts | [empower-vision](https://github.com/nathnael-desta/empower-vision) |
+| **Empower Vision** | Edge Computer Vision & Assistive AI | YOLOv11n / YOLOv5su, ESP32-CAM, Arduino Nano, FastAPI, Twilio | Wearable obstacle detection, 5-region distance cues, dual-ultrasonic PWM haptics, fall/SOS alerts & Cirkit schematics | [empower-vision](https://github.com/nathnael-desta/empower-vision) |
 | **NeuroScopeAI** | Biomedical Computer Vision | PyTorch (ResNet18 + CNN), FastAPI, Next.js | `99.24%` Brain Tumor, `99.85%` Hemorrhagic, `96.96%` Parkinson's, `90.66%` Stroke (`n=3,816` test scans) | [brain-tumor](https://github.com/nathnael-desta/brain-tumor) |
 | **Smart Grid & Load Control** | Embedded AI & Control | FastAPI, Arduino Mega, ESP32, React | Live telemetry, deterministic safety governor, priority load-shedding & health scoring | [smart_grid_system](https://github.com/nathnael-desta/smart_grid_system) |
 | **Galaxy Workflow Subgraph Mining** | Graph ML & Mining | PyTorch Geometric, Cypher, Neo4j Aura | Frequent subgraph mining (`28` mined patterns) & neural subgraph matching on workflow graphs | [galaxy-mining](https://github.com/nathnael-desta/galaxy-mining) |

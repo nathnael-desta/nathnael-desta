@@ -25,7 +25,7 @@ I build applied machine learning and end-to-end engineering systems across **com
 
 - **ML & AI:** PyTorch, PyTorch Geometric, torchvision (ResNet18/CNNs), Ultralytics YOLO (YOLOv5/v8/v11), LangChain, Weaviate, Graph ML, RAG
 - **Backend & Systems:** Python, FastAPI, Flask, TypeScript, Node.js, Go, Neo4j (Cypher), PostgreSQL, Redis, RabbitMQ, WebSockets, Docker
-- **Edge & Embedded:** ESP32, ESP32-CAM, Arduino Mega, C/C++, Serial Telemetry Bridges, Sensor Interfacing & Relay Control
+- **Edge & Embedded:** ESP32, ESP32-CAM, Arduino Mega, Arduino Nano, C/C++, Serial Telemetry Bridges, Sensor Interfacing & Relay Control
 - **Frontend & Mobile:** React, Next.js, Vue, React Native (Expo), Tailwind CSS
 
 ---
